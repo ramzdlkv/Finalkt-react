@@ -1,0 +1,139 @@
+
+.products-page {
+  width: min(100%, 1100px);
+  margin: 0 auto;
+}
+
+.products-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 26px;
+}
+
+.products-header h1,
+.products-page h2 {
+  margin: 0;
+  color: #212844;
+  font-size: 30px;
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 20px;
+}
+
+.product-card {
+  padding: 22px;
+  background: #fff;
+  border: 1px solid #e5edf0;
+  border-radius: 18px;
+  box-shadow: 0 8px 25px rgba(33, 40, 68, .05);
+  transition: border-color .2s, transform .2s;
+}
+
+.product-card:hover {
+  border-color: #008ecc;
+  transform: translateY(-3px);
+}
+
+.product-card h3 {
+  margin: 0 0 12px;
+  color: #212844;
+  font-size: 19px;
+}
+
+.product-card p {
+  margin: 7px 0;
+  color: #666666;
+  overflow-wrap: anywhere;
+}
+
+.product-card .product-price {
+  color: #008ecc;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.product-card button,
+.danger-button {
+  min-height: 40px;
+  margin-top: 12px;
+  padding: 9px 15px;
+  color: #fff;
+  background: #e05252;
+  border: 0;
+  border-radius: 9px;
+  transition: background .2s;
+}
+
+.product-card button:hover,
+.danger-button:hover {
+  background: #c83d3d;
+}
+
+
+.products-page {
+  padding: 30px 100px 70px;
+}
+
+.products-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 25px;
+}
+
+.products-heading h1 {
+  color: #212844;
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 22px;
+}
+
+.product-card {
+  border: 1px solid #ededed;
+  border-radius: 16px;
+  overflow: hidden;
+  background: white;
+}
+
+.product-card-image {
+  width: 100%;
+  height: 190px;
+  object-fit: contain;
+  padding: 15px;
+  background: #f7fafb;
+}
+
+.product-card-info {
+  padding: 17px;
+}
+
+.product-card-info h3 {
+  margin: 0 0 8px;
+  color: #212844;
+}
+
+.product-price {
+  color: #008ecc;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.empty-state {
+  padding: 35px 100px;
+  color: #666;
+}
+
+@media (max-width: 700px) {
+  .products-page {
+    padding-left: 18px;
+    padding-right: 18px;
+  }
+}
